@@ -29,10 +29,11 @@ End-to-end data analytics project using 2024 NYC Yellow Taxi trip records.
 Python, SQL, DuckDB, Pandas, GeoPandas, Scikit-learn,
 Excel, Power BI, Streamlit, Plotly, Pytest.
 
-## Reports
+## Live Dashboard & Reports
 
-- [Power BI Report](dashboard/powerbi/NYC_Taxi_PowerBI_Report.pdf)
-- [Power BI Model](dashboard/powerbi/NYC_Taxi_Analytics_Model.pbix)
+- [Streamlit Dashboard](https://nyctaxi-kz.streamlit.app/)
+- [Power BI Report (PDF)](dashboard/powerbi/NYC_Taxi_PowerBI_Report.pdf)
+- [Power BI Model (PBIX)](dashboard/powerbi/NYC_Taxi_Analytics_Model.pbix)
 - [Excel Business Report](reports/excel/NYC_Taxi_Business_Analytics_Report.xlsx)
 - [Business Insights](docs/business_insights.md)
 
