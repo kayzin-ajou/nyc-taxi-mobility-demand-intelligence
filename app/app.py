@@ -259,21 +259,12 @@ st.sidebar.write("January – December 2024")
 st.sidebar.divider()
 
 st.sidebar.markdown(
-    "[Official Data Source]"
-    "(https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page)"
+    "[Power BI Report (PDF)](https://github.com/kayzin-ajou/nyc-taxi-mobility-demand-intelligence/blob/main/dashboard/powerbi/NYC_Taxi_PowerBI_Report.pdf)"
 )
 
-pdf = ROOT / "dashboard/powerbi/NYC_Taxi_PowerBI_Report.pdf"
-
-if pdf.exists():
-    st.sidebar.download_button(
-        "Power BI Report (PDF)",
-        data=pdf.read_bytes(),
-        file_name=pdf.name,
-        mime="application/pdf"
-    )
-
-
+st.sidebar.markdown(
+    "[GitHub Repository](https://github.com/kayzin-ajou/nyc-taxi-mobility-demand-intelligence)"
+)
 
 
 # PAGE 1
