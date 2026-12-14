@@ -1,0 +1,4 @@
+location_id,borough,zone_name,service_zone,is_airport,pickup_trips,dropoff_trips,net_pickup_flow,recorded_trip_charges,avg_trip_charge,avg_duration_minutes,avg_distance_miles,pickup_share_pct
+132,Queens,JFK Airport,Airports,True,1868279,414845,1453434,154499909.85,82.7,43.59,15.95,4.709
+138,Queens,LaGuardia Airport,Airports,True,1260204,464831,795373,86376729.34,68.54,31.58,9.7,3.1763
+1,EWR,Newark Airport,EWR,True,1161,104674,-103513,107984.87,93.01,7.44,3.22,0.0029

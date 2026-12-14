@@ -1,0 +1,264 @@
+location_id,trip_records,recorded_trip_charges,avg_duration_minutes,avg_distance_miles,avg_speed_mph,recorded_charge_per_trip_hour,low_speed_share_pct,zone_name,borough,is_airport
+237,1871216,38800598.11,12.17,1.78,8.85,102.25,48.28,Upper East Side South,Manhattan,False
+132,1868279,154499909.85,43.59,15.95,23.9,113.83,0.74,JFK Airport,Queens,True
+161,1860904,46978920.07,15.58,2.41,8.51,97.23,55.34,Midtown Center,Manhattan,False
+236,1690879,35716188.6,12.25,1.97,9.65,103.49,38.34,Upper East Side North,Manhattan,False
+162,1380961,33943993.9,14.96,2.33,8.97,98.56,50.82,Midtown East,Manhattan,False
+230,1337612,38777009.63,17.35,3.19,9.54,100.26,47.72,Times Sq/Theatre District,Manhattan,False
+186,1323687,33861792.11,17.14,2.34,8.23,89.56,54.69,Penn Station/Madison Sq West,Manhattan,False
+142,1280791,28622540.63,13.1,2.19,9.91,102.35,32.84,Lincoln Square East,Manhattan,False
+138,1260204,86376729.34,31.58,9.7,20.45,130.24,1.36,LaGuardia Airport,Queens,True
+170,1139602,27732973.97,14.75,2.33,9.17,98.99,48.58,Murray Hill,Manhattan,False
+163,1135935,28700500.03,15.38,2.48,8.88,98.56,50.18,Midtown North,Manhattan,False
+239,1111309,24578523.88,12.68,2.22,10.39,104.65,27.02,Upper West Side South,Manhattan,False
+68,1077746,28134489.9,17.07,2.54,8.91,91.77,47.29,East Chelsea,Manhattan,False
+234,1074617,24569756.67,14.17,2.07,8.73,96.81,47.61,Union Sq,Manhattan,False
+48,1003268,24297398.83,14.19,2.54,10.26,102.37,35.73,Clinton East,Manhattan,False
+249,919975,21218982.48,14.11,2.27,9.63,98.06,38.04,West Village,Manhattan,False
+79,916063,21123618.65,13.65,2.43,10.52,101.34,32.42,East Village,Manhattan,False
+164,905654,22580823.41,14.98,2.44,9.09,99.84,48.12,Midtown South,Manhattan,False
+141,903368,18967704.93,12.14,1.98,9.93,103.76,39.26,Lenox Hill West,Manhattan,False
+107,797062,17962701.16,13.45,2.19,9.77,100.5,41.1,Gramercy,Manhattan,False
+140,781077,18064552.09,13.93,2.41,10.35,99.64,37.73,Lenox Hill East,Manhattan,False
+238,769244,16765809.2,12.5,2.28,10.81,104.6,21.95,Upper West Side North,Manhattan,False
+263,743990,15868701.31,11.73,2.24,11.3,109.13,26.08,Yorkville West,Manhattan,False
+246,697368,17347181.23,15.94,2.39,9.12,93.62,43.65,West Chelsea/Hudson Yards,Manhattan,False
+229,694695,15560639.02,13.55,2.09,9.4,99.16,47.46,Sutton Place/Turtle Bay North,Manhattan,False
+43,632966,14716917.77,14.58,2.21,9.2,95.67,42.05,Central Park,Manhattan,False
+90,632495,14546084.95,14.0,2.16,9.19,98.6,44.68,Flatiron,Manhattan,False
+100,605911,15297635.74,15.77,2.47,8.68,96.04,53.21,Garment District,Manhattan,False
+114,578309,13398652.8,14.16,2.32,9.67,98.14,35.47,Greenwich Village South,Manhattan,False
+113,565435,12905528.13,14.25,2.13,8.86,96.07,46.48,Greenwich Village North,Manhattan,False
+262,544171,12212653.23,12.45,2.46,11.48,108.14,27.1,Yorkville East,Manhattan,False
+231,540620,14675902.98,16.9,3.11,10.67,96.39,31.68,TriBeCa/Civic Center,Manhattan,False
+233,460187,11835523.21,15.02,2.7,10.33,102.76,43.24,UN/Turtle Bay South,Manhattan,False
+143,443823,9620471.82,12.72,2.2,10.41,102.23,28.17,Lincoln Square West,Manhattan,False
+148,432645,11093891.39,15.27,2.98,11.19,100.74,27.45,Lower East Side,Manhattan,False
+137,421068,9468511.95,13.72,2.33,10.54,98.32,37.15,Kips Bay,Manhattan,False
+144,408991,10105485.09,15.9,2.55,9.52,93.24,37.65,Little Italy/NoLiTa,Manhattan,False
+158,401460,10131283.64,15.89,2.65,9.75,95.31,37.79,Meatpacking/West Village West,Manhattan,False
+211,329136,8144247.44,16.0,2.47,9.2,92.81,41.68,SoHo,Manhattan,False
+151,314838,6780218.17,12.98,2.44,10.93,99.52,18.89,Manhattan Valley,Manhattan,False
+75,250710,5505800.14,14.36,2.72,11.52,91.77,23.29,East Harlem South,Manhattan,False
+13,245086,7952607.63,18.89,4.39,13.38,103.04,16.45,Battery Park City,Manhattan,False
+50,240956,5783991.1,14.2,2.65,10.96,101.42,30.76,Clinton West,Manhattan,False
+87,224448,7179160.74,19.38,4.37,13.25,99.03,21.88,Financial District North,Manhattan,False
+261,208392,6856961.86,21.07,4.25,11.55,93.7,28.45,World Trade Center,Manhattan,False
+125,201795,5018746.29,15.13,2.6,10.03,98.65,34.23,Hudson Sq,Manhattan,False
+166,191138,4558021.2,15.37,2.97,11.24,93.09,15.35,Morningside Heights,Manhattan,False
+70,153601,10182750.04,30.68,9.55,20.71,129.63,1.76,East Elmhurst,Queens,False
+88,120157,4009328.43,20.82,4.72,13.81,96.17,17.77,Financial District South,Manhattan,False
+264,113080,3404905.2,17.18,3.75,11.67,105.18,32.63,N/A,Unknown,False
+41,111485,2482672.42,15.65,2.99,10.91,85.36,22.55,Central Harlem,Manhattan,False
+24,101848,2312519.06,14.06,2.69,11.09,96.87,16.05,Bloomingdale,Manhattan,False
+74,99906,2224122.27,15.49,3.08,12.24,86.25,21.95,East Harlem North,Manhattan,False
+209,83173,2553742.67,18.65,4.15,13.22,98.79,23.46,Seaport,Manhattan,False
+4,66870,1619327.97,15.46,2.92,11.18,93.99,28.36,Alphabet City,Manhattan,False
+45,61460,1765782.28,19.59,3.56,10.64,88.01,36.96,Chinatown,Manhattan,False
+232,59467,1658920.11,18.54,3.67,11.97,90.29,27.59,Two Bridges/Seward Park,Manhattan,False
+224,58800,1376533.71,14.65,2.63,10.9,95.91,34.93,Stuy Town/Peter Cooper Village,Manhattan,False
+42,54700,1346602.95,20.55,4.03,11.69,71.89,24.23,Central Harlem North,Manhattan,False
+116,36138,936331.62,18.76,4.19,13.11,82.86,14.73,Hamilton Heights,Manhattan,False
+226,32297,1238758.19,21.47,5.03,15.0,107.18,15.43,Sunnyside,Queens,False
+244,31521,925768.63,21.52,5.17,14.59,81.9,14.68,Washington Heights South,Manhattan,False
+255,31185,914770.81,20.62,4.54,13.15,85.35,13.37,Williamsburg (North Side),Brooklyn,False
+65,30346,968858.45,23.22,5.09,13.62,82.48,18.94,Downtown Brooklyn/MetroTech,Brooklyn,False
+152,29096,683585.35,16.18,3.48,12.7,87.1,15.33,Manhattanville,Manhattan,False
+33,28074,897974.35,24.24,5.2,13.12,79.16,18.28,Brooklyn Heights,Brooklyn,False
+145,26405,1131105.16,20.9,5.08,15.76,123.0,15.21,Long Island City/Hunters Point,Queens,False
+7,25577,684863.43,19.71,4.28,13.07,81.51,19.69,Astoria,Queens,False
+61,24821,745375.47,33.01,5.49,10.16,54.58,37.0,Crown Heights North,Brooklyn,False
+97,23993,699934.95,24.21,4.74,11.9,72.3,25.26,Fort Greene,Brooklyn,False
+25,21816,651983.33,25.23,4.92,11.77,71.08,26.16,Boerum Hill,Brooklyn,False
+256,21784,667212.73,21.61,4.59,13.05,85.03,18.72,Williamsburg (South Side),Brooklyn,False
+181,19756,611367.26,26.82,5.16,11.63,69.23,25.36,Park Slope,Brooklyn,False
+66,19720,630530.4,22.27,5.0,13.61,86.14,14.22,DUMBO/Vinegar Hill,Brooklyn,False
+146,18995,513310.83,18.04,3.66,12.29,89.9,18.5,Long Island City/Queens Plaza,Queens,False
+93,18663,1255188.41,25.75,9.85,25.05,156.74,2.08,Flushing Meadows-Corona Park,Queens,False
+80,18570,623766.72,21.89,5.43,15.55,92.07,12.43,East Williamsburg,Brooklyn,False
+76,18369,603840.78,38.69,6.9,11.53,50.99,33.87,East New York,Brooklyn,False
+12,16362,547650.96,22.04,4.42,12.05,91.12,22.72,Battery Park,Manhattan,False
+112,15329,453482.36,21.1,4.72,13.75,84.14,11.55,Greenpoint,Brooklyn,False
+188,15328,461674.91,35.39,5.6,9.6,51.07,41.6,Prospect-Lefferts Gardens,Brooklyn,False
+129,15247,583996.16,20.41,4.94,17.51,112.58,19.03,Jackson Heights,Queens,False
+39,14480,476542.43,37.34,6.65,11.52,52.88,30.81,Canarsie,Brooklyn,False
+216,14034,876656.07,20.87,5.9,22.65,179.59,7.3,South Ozone Park,Queens,False
+10,13929,1019806.16,39.39,12.07,20.33,111.52,5.94,Baisley Park,Queens,False
+89,13383,425331.65,37.19,6.09,10.11,51.28,39.33,Flatbush/Ditmas Park,Brooklyn,False
+37,12759,393553.47,29.44,5.58,11.96,62.86,25.98,Bushwick South,Brooklyn,False
+225,12722,385935.71,34.04,5.53,10.0,53.47,38.99,Stuyvesant Heights,Brooklyn,False
+17,12431,367091.69,30.27,5.18,10.54,58.53,34.86,Bedford,Brooklyn,False
+49,12394,378927.32,30.19,5.32,10.97,60.76,29.47,Clinton Hill,Brooklyn,False
+130,12179,535693.66,28.93,8.39,19.49,91.22,9.8,Jamaica,Queens,False
+260,10947,396633.24,19.89,4.74,15.66,109.29,16.53,Woodside,Queens,False
+35,10909,328242.75,37.67,6.0,9.71,47.92,45.58,Brownsville,Brooklyn,False
+168,10671,324475.47,25.59,5.81,14.59,71.31,18.68,Mott Haven/Port Morris,Bronx,False
+72,10357,306476.63,35.71,5.74,9.83,49.72,40.33,East Flatbush/Remsen Village,Brooklyn,False
+223,9966,457423.45,21.64,6.0,19.22,127.25,10.32,Steinway,Queens,False
+243,9617,308665.89,24.0,6.11,15.48,80.23,16.29,Washington Heights North,Manhattan,False
+95,9466,324543.22,28.39,6.54,15.32,72.45,15.76,Forest Hills,Queens,False
+179,9412,262417.66,21.85,4.54,12.66,76.55,21.83,Old Astoria,Queens,False
+197,9368,403642.02,25.22,6.01,17.21,102.52,12.07,Richmond Hill,Queens,False
+91,9358,287156.58,38.64,6.17,10.04,47.65,37.8,Flatlands,Brooklyn,False
+82,9241,345695.12,23.04,5.42,15.59,97.41,18.46,Elmhurst,Queens,False
+52,8849,271069.03,22.65,4.66,11.87,81.13,25.9,Cobble Hill,Brooklyn,False
+71,8772,251322.34,34.67,5.31,9.35,49.59,44.95,East Flatbush/Farragut,Brooklyn,False
+265,8425,678415.34,20.11,7.33,25.55,240.2,12.52,Outside of NYC,N/A,False
+177,8228,254805.06,35.05,5.99,10.6,53.01,36.33,Ocean Hill,Brooklyn,False
+36,8154,255488.41,24.99,5.53,13.51,75.23,14.99,Bushwick North,Brooklyn,False
+195,8151,452196.62,31.68,9.44,17.72,105.08,11.8,Red Hook,Brooklyn,False
+62,8109,238436.2,33.81,5.38,9.66,52.18,41.05,Crown Heights South,Brooklyn,False
+215,8057,463104.73,37.33,10.35,18.67,92.39,9.53,South Jamaica,Queens,False
+247,7337,251153.35,28.18,6.38,14.3,72.88,19.45,West Concourse,Bronx,False
+40,7234,222215.86,21.79,4.7,12.87,84.59,20.46,Carroll Gardens,Brooklyn,False
+189,7159,219343.41,27.66,5.12,11.08,66.47,26.12,Prospect Heights,Brooklyn,False
+193,7109,197717.22,21.6,4.16,11.65,77.25,24.97,Queensbridge/Ravenswood,Queens,False
+157,6923,304316.41,21.2,5.88,18.33,124.4,8.94,Maspeth,Queens,False
+219,6320,446910.32,38.94,12.57,22.56,108.94,5.16,Springfield Gardens South,Queens,False
+69,6111,198655.77,35.65,6.55,11.78,54.72,31.16,East Concourse/Concourse Village,Bronx,False
+14,6066,229578.17,38.84,8.59,16.2,58.47,19.25,Bay Ridge,Brooklyn,False
+55,5538,244139.86,53.36,10.79,13.26,49.57,20.24,Coney Island,Brooklyn,False
+85,5440,166271.5,35.55,5.78,9.83,51.59,39.71,Erasmus,Brooklyn,False
+159,5396,161346.45,31.63,5.77,11.19,56.73,32.67,Melrose South,Bronx,False
+51,5340,230628.31,48.51,10.69,15.11,53.42,12.92,Co-Op City,Bronx,False
+228,5276,194483.2,33.73,7.16,14.26,65.57,22.37,Sunset Park West,Brooklyn,False
+28,5225,266288.74,28.66,8.62,21.41,106.68,9.3,Briarwood/Jamaica Hills,Queens,False
+134,5223,296866.26,22.07,5.94,19.33,154.54,12.54,Kew Gardens,Queens,False
+213,5130,185652.66,38.5,8.22,14.89,56.4,15.77,Soundview/Castle Hill,Bronx,False
+222,5117,185127.15,43.86,7.91,11.8,49.49,35.29,Starrett City,Brooklyn,False
+205,4995,205721.47,47.22,10.31,13.93,52.33,12.61,Saint Albans,Queens,False
+218,4395,178876.17,44.97,9.7,14.08,54.31,15.18,Springfield Gardens North,Queens,False
+165,4387,128984.96,39.0,5.71,9.03,45.23,47.75,Midwood,Brooklyn,False
+56,4385,198770.54,30.65,7.3,17.13,88.74,14.48,Corona,Queens,False
+77,4358,139738.52,38.61,6.78,10.99,49.83,35.31,East New York/Pennsylvania Avenue,Brooklyn,False
+198,4306,132544.89,27.36,5.51,12.72,67.51,19.67,Ridgewood,Queens,False
+155,4164,143175.5,38.01,6.8,11.9,54.28,31.05,Marine Park/Mill Basin,Brooklyn,False
+191,4155,179303.96,43.49,11.03,17.31,59.53,7.73,Queens Village,Queens,False
+196,4150,172093.51,26.73,6.43,16.43,93.09,12.92,Rego Park,Queens,False
+127,4130,141078.67,30.99,7.2,15.24,66.14,17.24,Inwood,Manhattan,False
+26,4028,121913.19,38.66,5.83,9.09,46.97,50.0,Borough Park,Brooklyn,False
+235,3962,140424.37,37.75,7.94,13.62,56.34,20.37,University Heights/Morris Heights,Bronx,False
+210,3952,151728.83,46.21,8.42,11.98,49.85,29.98,Sheepshead Bay,Brooklyn,False
+92,3875,145097.18,31.62,7.86,16.74,71.05,12.54,Flushing,Queens,False
+182,3864,148372.19,43.22,8.77,13.57,53.31,18.09,Parkchester,Bronx,False
+167,3835,123842.83,35.99,6.56,11.2,53.84,31.5,Morrisania/Melrose,Bronx,False
+63,3752,126085.7,35.0,6.82,12.75,57.61,24.36,Cypress Hills,Brooklyn,False
+254,3747,149829.2,45.09,9.7,13.96,53.21,15.69,Williamsbridge/Olinville,Bronx,False
+117,3661,183825.5,60.22,13.23,14.07,50.03,9.4,Hammels/Arverne,Queens,False
+86,3646,193785.98,64.91,14.76,14.48,49.13,9.9,Far Rockaway,Queens,False
+83,3513,138250.92,19.85,5.04,18.2,118.94,13.75,Elmhurst/Maspeth,Queens,False
+119,3510,127266.54,32.75,7.23,14.37,66.42,21.45,Highbridge,Bronx,False
+106,3370,106621.58,26.71,5.34,12.3,71.06,25.46,Gowanus,Brooklyn,False
+169,3365,111961.37,35.16,7.17,12.93,56.77,22.67,Mount Hope,Bronx,False
+258,3213,107403.31,32.91,6.97,13.89,60.94,15.38,Woodhaven,Queens,False
+78,3197,113124.32,40.16,7.91,12.65,52.87,23.77,East Tremont,Bronx,False
+22,2970,100717.67,40.55,7.14,11.13,50.17,34.38,Bensonhurst West,Brooklyn,False
+123,2860,90894.04,39.0,6.56,10.3,48.89,39.23,Homecrest,Brooklyn,False
+133,2840,92741.05,32.56,6.11,11.97,60.18,29.44,Kensington,Brooklyn,False
+121,2812,95974.61,34.5,7.47,14.7,59.35,17.67,Hillcrest/Pomonok,Queens,False
+29,2740,114300.0,49.72,9.63,12.77,50.34,24.12,Brighton Beach,Brooklyn,False
+124,2698,123457.01,29.62,8.41,19.83,92.7,9.64,Howard Beach,Queens,False
+47,2661,92176.94,38.02,7.49,12.71,54.66,25.48,Claremont/Bathgate,Bronx,False
+241,2652,101915.94,42.32,8.84,13.78,54.48,16.33,Van Cortlandt Village,Bronx,False
+242,2651,95990.89,39.12,8.2,13.78,55.54,19.46,Van Nest/Morris Park,Bronx,False
+217,2649,80460.84,27.15,5.05,11.81,67.13,37.0,South Williamsburg,Brooklyn,False
+18,2536,94864.72,40.05,8.5,13.34,56.04,18.3,Bedford Park,Bronx,False
+131,2518,93142.43,36.69,8.7,16.29,60.5,11.87,Jamaica Estates,Queens,False
+220,2474,93412.16,35.7,8.52,15.91,63.46,13.06,Spuyten Duyvil/Kingsbridge,Bronx,False
+212,2446,84464.58,33.29,7.46,15.29,62.23,15.25,Soundview/Bruckner,Bronx,False
+248,2445,84915.18,36.22,7.8,14.68,57.53,16.93,West Farms/Bronx River,Bronx,False
+34,2391,75253.5,22.46,5.21,13.96,84.09,14.05,Brooklyn Navy Yard,Brooklyn,False
+203,2344,116589.83,45.41,11.68,18.65,65.72,8.92,Rosedale,Queens,False
+149,2340,74330.93,39.58,6.53,10.11,48.16,36.5,Madison,Brooklyn,False
+160,2326,89201.53,26.93,6.38,15.72,85.45,11.01,Middle Village,Queens,False
+126,2304,78855.5,32.74,7.0,13.87,62.72,19.4,Hunts Point,Bronx,False
+250,2166,74999.62,36.91,7.6,14.41,56.28,15.6,Westchester Village/Unionport,Bronx,False
+139,2135,98494.13,50.5,11.96,15.71,54.81,8.95,Laurelton,Queens,False
+108,2134,85646.67,47.83,9.33,12.79,50.35,27.79,Gravesend,Brooklyn,False
+135,2089,76975.12,34.2,7.76,15.57,64.65,13.79,Kew Gardens Hills,Queens,False
+174,2081,88262.13,45.47,10.13,14.62,55.97,16.96,Norwood,Bronx,False
+208,2060,81716.05,37.19,9.15,17.96,63.99,9.13,Schuylerville/Edgewater Park,Bronx,False
+21,2040,70331.62,41.65,7.3,11.19,49.66,33.58,Bensonhurst East,Brooklyn,False
+81,2025,82945.71,46.31,10.15,14.71,53.07,13.53,Eastchester,Bronx,False
+38,2021,99042.32,48.87,12.19,17.5,60.16,10.44,Cambria Heights,Queens,False
+136,2012,72178.05,40.24,7.9,12.93,53.49,20.63,Kingsbridge Heights,Bronx,False
+60,1996,68989.93,38.45,7.72,12.91,53.93,23.45,Crotona Park East,Bronx,False
+227,1986,68215.59,39.59,7.04,11.25,52.06,36.66,Sunset Park East,Brooklyn,False
+259,1980,83471.46,44.75,10.57,15.64,56.52,9.55,Woodlawn/Wakefield,Bronx,False
+202,1968,70127.08,28.54,5.65,12.33,74.92,21.44,Roosevelt Island,Manhattan,False
+147,1933,63983.08,34.86,6.66,12.1,56.97,27.16,Longwood,Bronx,False
+102,1910,58674.01,27.31,5.89,13.5,67.49,16.65,Glendale,Queens,False
+180,1830,70587.94,30.72,6.95,15.13,75.33,12.3,Ozone Park,Queens,False
+173,1793,55265.79,25.64,6.18,15.34,72.14,19.63,North Corona,Queens,False
+32,1778,70523.47,46.79,9.27,13.03,50.87,20.19,Bronxdale,Bronx,False
+194,1764,113864.58,22.27,6.65,21.07,173.93,4.2,Randalls Island,Manhattan,False
+257,1756,61423.96,31.63,6.54,13.42,66.34,20.96,Windsor Terrace,Brooklyn,False
+20,1686,63026.9,41.79,8.29,12.76,53.67,21.0,Belmont,Bronx,False
+54,1637,56629.18,23.44,5.7,14.76,88.54,16.98,Columbia Street,Brooklyn,False
+185,1636,58379.75,40.6,7.95,12.97,52.74,20.9,Pelham Parkway,Bronx,False
+200,1587,65710.14,39.25,9.9,17.49,63.3,8.63,Riverdale/North Riverdale/Fieldston,Bronx,False
+67,1555,54027.35,34.51,7.06,13.18,60.41,24.12,Dyker Heights,Brooklyn,False
+3,1524,59317.79,42.83,9.17,14.23,54.53,15.55,Allerton/Pelham Gardens,Bronx,False
+19,1519,62556.39,30.96,9.69,21.8,79.8,5.73,Bellerose,Queens,False
+122,1316,50684.4,40.94,9.19,14.79,56.44,10.71,Hollis,Queens,False
+150,1314,50609.48,39.38,8.03,14.13,58.68,22.83,Manhattan Beach,Brooklyn,False
+94,1311,45990.09,39.28,7.7,12.11,53.58,24.71,Fordham South,Bronx,False
+190,1298,40840.64,26.91,4.87,10.89,70.16,23.27,Prospect Park,Brooklyn,False
+201,1213,56008.73,48.99,11.79,15.94,56.55,7.34,Rockaway Park,Queens,False
+171,1168,42120.62,36.19,8.38,15.3,59.78,11.9,Murray Hill-Queens,Queens,False
+1,1161,107984.87,7.44,3.22,20.65,750.45,22.65,Newark Airport,EWR,True
+11,1152,44795.83,39.05,8.61,14.68,59.75,23.35,Bath Beach,Brooklyn,False
+252,1140,45200.86,29.14,8.5,20.72,81.65,6.58,Whitestone,Queens,False
+53,1134,45095.37,29.61,8.11,18.34,80.57,7.05,College Point,Queens,False
+98,1065,38697.65,35.11,8.44,16.25,62.1,11.27,Fresh Meadows,Queens,False
+178,1051,32842.44,36.1,6.12,10.26,51.93,37.68,Ocean Parkway South,Brooklyn,False
+192,1018,34288.55,28.16,7.03,18.26,71.77,9.43,Queensboro Hill,Queens,False
+16,995,38936.09,35.09,8.92,18.71,66.91,8.44,Bayside,Queens,False
+101,898,38431.54,34.87,10.83,21.78,73.63,6.01,Glen Oaks,Queens,False
+175,888,34375.64,34.72,9.46,19.41,66.9,5.97,Oakland Gardens,Queens,False
+183,828,33228.08,42.22,9.88,16.65,57.04,10.02,Pelham Bay,Bronx,False
+9,710,25327.05,32.05,7.93,16.45,66.78,15.49,Auburndale,Queens,False
+153,683,22115.81,32.25,6.94,13.93,60.24,15.81,Marble Hill,Manhattan,False
+207,682,41935.51,24.19,6.21,20.36,152.51,9.82,Saint Michaels Cemetery/Woodside,Queens,False
+64,671,29076.92,28.75,9.69,24.68,90.44,3.43,Douglaston,Queens,False
+15,648,27691.84,36.08,10.57,21.33,71.06,3.7,Bay Terrace/Fort Totten,Queens,False
+154,624,25609.03,21.41,7.21,24.13,115.02,4.49,Marine Park/Floyd Bennett Field,Brooklyn,False
+6,552,14931.28,17.3,7.31,29.3,93.79,0.54,Arrochar/Fort Wadsworth,Staten Island,False
+73,493,17891.99,38.08,8.24,14.28,57.19,13.39,East Flushing,Queens,False
+128,369,12999.1,26.56,7.05,15.99,79.59,11.65,Inwood Hill Park,Manhattan,False
+31,330,15805.69,36.05,9.22,16.44,79.71,11.82,Bronx Park,Bronx,False
+46,295,14363.34,44.97,12.25,18.84,64.97,4.75,City Island,Bronx,False
+240,286,11066.44,31.79,8.31,18.06,73.04,11.54,Van Cortlandt Park,Bronx,False
+96,259,9371.66,21.99,6.17,17.12,98.71,8.49,Forest Park/Highland Park,Queens,False
+57,258,10715.34,26.7,8.15,20.08,93.34,9.3,Corona,Queens,False
+253,247,13021.15,24.27,9.25,24.98,130.32,2.83,Willets Point,Queens,False
+120,240,10690.9,18.78,6.08,19.0,142.29,13.75,Highbridge Park,Manhattan,False
+8,210,15015.3,22.46,7.61,21.5,190.97,7.62,Astoria Park,Queens,False
+27,163,7428.74,33.84,10.38,20.93,80.81,3.68,Breezy Point/Fort Tilden/Riis Beach,Queens,False
+184,158,7321.36,29.82,9.24,22.26,93.25,6.33,Pelham Bay Park,Bronx,False
+58,149,5859.98,28.86,8.8,19.87,81.77,7.38,Country Club,Bronx,False
+23,133,8699.21,36.22,14.64,26.39,108.35,1.5,Bloomfield/Emerson Hill,Staten Island,False
+221,132,5984.16,26.26,8.46,19.83,103.57,7.58,Stapleton,Staten Island,False
+214,120,4739.35,24.63,9.03,21.33,96.19,6.67,South Beach/Dongan Hills,Staten Island,False
+59,90,3319.95,39.22,8.39,14.17,56.43,14.44,Crotona Park,Bronx,False
+30,82,2807.61,24.93,7.47,18.66,82.4,3.66,Broad Channel,Queens,False
+115,82,4302.47,27.49,11.65,24.57,114.54,0.0,Grymes Hill/Clifton,Staten Island,False
+118,75,4425.44,38.3,13.57,23.91,92.44,4.0,Heartland Village/Todt Hill,Staten Island,False
+172,70,3323.02,29.59,10.85,21.29,96.25,1.43,New Dorp/Midland Beach,Staten Island,False
+111,64,2552.79,35.5,6.66,12.14,67.42,17.19,Green-Wood Cemetery,Brooklyn,False
+251,58,3642.44,29.07,10.74,23.08,129.64,10.34,Westerleigh,Staten Island,False
+2,56,3760.08,36.8,14.43,25.58,109.47,0.0,Jamaica Bay,Queens,False
+206,41,2138.66,29.35,10.25,22.63,106.63,4.88,Saint George/New Brighton,Staten Island,False
+156,39,3357.82,35.03,16.62,28.48,147.48,5.13,Mariners Harbor,Staten Island,False
+245,36,2084.7,34.13,11.77,20.71,101.79,2.78,West Brighton,Staten Island,False
+176,30,1334.47,34.65,10.81,18.76,77.04,3.33,Oakwood,Staten Island,False
+109,26,1612.92,41.26,13.67,22.85,90.21,3.85,Great Kills,Staten Island,False
+187,24,1087.49,32.61,10.98,20.04,83.36,8.33,Port Richmond,Staten Island,False
+199,16,771.97,23.94,7.9,21.33,120.95,0.0,Rikers Island,Bronx,False
+84,11,702.56,31.18,15.6,27.36,122.9,9.09,Eltingville/Annadale/Prince's Bay,Staten Island,False
+44,10,1232.44,33.75,22.27,34.09,219.11,20.0,Charleston/Tottenville,Staten Island,False
+204,6,441.5,37.2,14.27,29.93,118.68,0.0,Rossville/Woodrow,Staten Island,False
+105,4,118.07,16.44,3.83,13.27,107.74,0.0,Governor's Island/Ellis Island/Liberty Island,Manhattan,False
+99,3,123.53,20.48,8.89,38.93,120.62,0.0,Freshkills Park,Staten Island,False
+5,2,92.28,43.61,11.83,17.97,63.48,0.0,Arden Heights,Staten Island,False
+110,1,12.5,6.13,1.8,17.61,122.28,0.0,Great Kills Park,Staten Island,False

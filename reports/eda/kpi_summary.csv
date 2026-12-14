@@ -1,0 +1,2 @@
+trip_records,start_date,end_date,recorded_trip_charges,recorded_fares,avg_trip_charge,avg_fare,avg_distance_miles,avg_duration_minutes,avg_speed_mph,total_distance_miles,total_trip_hours,avg_known_passengers,unknown_passenger_records,credit_card_trips,credit_card_share_pct,recorded_charge_per_mile,recorded_charge_per_trip_hour
+39674698,2024-01-01,2024-12-31,1135579200.3,785198924.7,28.62,19.79,3.42,16.92,10.88,135725118.7,11186473.25,1.35,4077600,30164077,76.03,8.37,101.51

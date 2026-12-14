@@ -1,0 +1,2 @@
+selected_model,selection_metric,forecast_horizon_days,training_days,validation_days,refit_training_days,test_days,baseline_test_mae,selected_test_mae,test_mae_improvement_pct
+Ridge Regression,Validation MAE,1,246,61,307,31,24787.58064516129,10280.009855062894,58.527578781394205

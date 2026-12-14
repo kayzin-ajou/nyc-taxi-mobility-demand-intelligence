@@ -1,0 +1,40 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store
+.env
+.env.*
+.streamlit/secrets.toml
+.ipynb_checkpoints/
+data/raw/
+data/processed/
+database/
+*.duckdb
+*.duckdb.wal
+*.parquet
+*.part
+*.log
+
+# Local environment
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+*.pyc
+.env
+.env.*
+secrets.toml
+*.log
+
+# Large datasets and local database
+data/raw/
+data/processed/
+database/
+*.parquet
+*.duckdb
+*.duckdb.wal
+
+# Temporary files
+~$*
+.ipynb_checkpoints/

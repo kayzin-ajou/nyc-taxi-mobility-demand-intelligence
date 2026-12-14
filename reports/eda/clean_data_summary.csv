@@ -1,0 +1,2 @@
+clean_trip_records,start_date,end_date,recorded_trip_charges,average_trip_charge,average_fare,average_distance_miles,average_duration_minutes,average_speed_mph,unknown_passenger_count
+39674698,2024-01-01,2024-12-31,1135579200.3,28.62,19.79,3.42,16.92,10.88,4077600.0

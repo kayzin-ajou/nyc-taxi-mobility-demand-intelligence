@@ -1,0 +1,46 @@
+validation,status
+Raw records reconciled,PASS
+Clean records reconciled,PASS
+Cleaning audit reconciled,PASS
+daily_performance reconciled,PASS
+monthly_performance reconciled,PASS
+hourly_performance reconciled,PASS
+weekday_performance reconciled,PASS
+payment_performance reconciled,PASS
+monthly_growth reconciled,PASS
+daily_trend reconciled,PASS
+daily_hourly_performance reconciled,PASS
+weekday_hour_performance reconciled,PASS
+time_period_performance reconciled,PASS
+distance_performance reconciled,PASS
+passenger_performance reconciled,PASS
+rate_performance reconciled,PASS
+route_performance reconciled,PASS
+borough_flow reconciled,PASS
+airport_performance reconciled,PASS
+zone_hour_demand reconciled,PASS
+operational_hourly reconciled,PASS
+operational_zone reconciled,PASS
+operational_distance reconciled,PASS
+zone_performance reconciled,PASS
+borough_performance reconciled,PASS
+366 calendar days,PASS
+24 hourly categories,PASS
+265 taxi zones,PASS
+"50,074 observed OD routes",PASS
+Complete daily demand series,PASS
+Daylight-saving missing hour identified,PASS
+Geographic coverage reconciled,PASS
+263 geographic features,PASS
+"3,308 matched routes",PASS
+Matched route thresholds,PASS
+Matched route median verified,PASS
+Three forecasting models,PASS
+Model selected by validation MAE,PASS
+276 forecast predictions,PASS
+Unique forecast predictions,PASS
+31 holdout test days,PASS
+Selected model test MAE reproduced,PASS
+Forecast improvement verified,PASS
+Saved forecasting model,PASS
+20 visualizations generated,PASS

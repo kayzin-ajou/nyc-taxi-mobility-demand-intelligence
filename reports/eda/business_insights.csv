@@ -1,0 +1,10 @@
+priority,category,finding,recommended_action,monitoring_kpi
+High,Demand Planning,"Thursday at 18:00 averages 8,880 trips.",Prioritize vehicle availability during recurring peak hours.,Hourly completed trips
+High,Geographic Allocation,Manhattan accounts for 88.83% of pickups.,Test location-specific vehicle allocation strategies.,Pickup trips by zone
+High,Travel Time Planning,Median matched-route peak duration is 49.06% longer than overnight duration.,Use time-dependent trip duration estimates.,Route-level trip duration
+High,Demand Forecasting,Ridge Regression reduces test MAE by 58.53% against the seasonal naive baseline.,Pilot next-day demand forecasts for capacity planning.,Forecast MAE and WAPE
+Medium,Airport Operations,"4,009,989 trips involve airports (10.11% of clean records).",Evaluate airport-specific scheduling and staging.,Airport pickup and dropoff volumes
+Medium,Short-Distance Mobility,71.39% of trips cover three miles or less.,Evaluate dispatch efficiency for short urban trips.,Short-trip duration and volume
+Medium,Seasonal Planning,"2024-10 has the highest monthly volume at 3,679,270 trips.",Validate recurring monthly patterns using additional years.,Monthly trips and average daily trips
+Medium,Operational Efficiency,15:00 has the lowest average trip speed at 9.15 mph.,Test additional travel-time allowances during slow periods.,Average trip speed and duration
+Medium,Payment Intelligence,Credit card trips represent 76.03% of records.,Monitor payment reliability and payment-type distributions.,Payment type share

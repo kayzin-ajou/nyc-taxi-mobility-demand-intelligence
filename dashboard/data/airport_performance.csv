@@ -1,0 +1,5 @@
+trip_type,trip_records,recorded_trip_charges,avg_trip_charge,avg_distance_miles,avg_duration_minutes,trip_share_pct
+Non-Airport,35664709,819597937.94,22.98,2.28,14.42,89.89
+Airport Pickup,3025639,235120211.48,77.71,13.64,39.44,7.63
+Airport Dropoff,880345,74996638.3,85.19,13.88,40.67,2.22
+Airport to Airport,104005,5864412.58,56.39,7.04,18.48,0.26

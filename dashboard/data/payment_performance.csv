@@ -1,0 +1,6 @@
+payment_key,payment_name,trip_records,recorded_trip_charges,avg_trip_charge,trip_share_pct
+1,Credit Card,30164077,896202723.3,29.71,76.03
+2,Cash,5276035,131229352.9,24.87,13.3
+0,Flex Fare,3694838,93563660.02,25.32,9.31
+4,Dispute,385285,10724783.28,27.84,0.97
+3,No Charge,154463,3858680.8,24.98,0.39

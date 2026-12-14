@@ -1,0 +1,30 @@
+{
+  "selected_model": "Ridge Regression",
+  "target": "Next-day observed clean taxi trips",
+  "forecast_horizon_days": 1,
+  "selection_metric": "Validation MAE",
+  "evaluation": "Rolling one-day-ahead evaluation",
+  "features": [
+    "lag_1",
+    "lag_7",
+    "lag_14",
+    "lag_21",
+    "lag_28",
+    "rolling_mean_7",
+    "rolling_std_7",
+    "rolling_mean_14",
+    "rolling_std_14",
+    "rolling_mean_28",
+    "rolling_std_28",
+    "weekday_sin",
+    "weekday_cos",
+    "is_weekend"
+  ],
+  "test_mae_improvement_pct": 58.527578781394205,
+  "limitations": [
+    "Only one calendar year of historical data",
+    "No weather, event or external supply features",
+    "Observed trips are not total market demand",
+    "Actual previous-day counts required"
+  ]
+}

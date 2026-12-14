@@ -1,0 +1,5 @@
+passenger_segment,trip_records,recorded_trip_charges,avg_trip_charge,avg_distance_miles,avg_duration_minutes,trip_share_pct
+Solo,27818561,783002096.72,28.15,3.28,16.48,70.12
+Pair,5244798,169181601.42,32.26,4.05,18.39,13.22
+Unknown,4077600,103281747.8,25.33,3.3,17.24,10.28
+Group,2533739,80113754.36,31.62,3.84,18.15,6.39

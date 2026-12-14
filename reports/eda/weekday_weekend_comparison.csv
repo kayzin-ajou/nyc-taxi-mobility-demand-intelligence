@@ -1,0 +1,3 @@
+is_weekend,observed_days,average_daily_trips,median_daily_trips,std_daily_trips,total_trips,total_recorded_charges,day_type
+False,262,109133.87022900763,109542.5,18181.132485790138,28593074,827379515.03,Weekday
+True,104,106554.07692307692,105903.0,18232.24615823865,11081624,308199685.27,Weekend

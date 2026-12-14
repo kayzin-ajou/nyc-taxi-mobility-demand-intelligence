@@ -1,0 +1,8 @@
+weekday_number,weekday,is_weekend,trip_records,recorded_trip_charges,observed_days,avg_daily_trips,avg_trip_charge
+1,Monday,False,4928735.0,147422569.15,53,92995.0,29.91
+2,Tuesday,False,5695046.0,162863926.48,53,107453.7,28.6
+3,Wednesday,False,5907279.0,169488392.59,52,113601.52,28.69
+4,Thursday,False,6198250.0,180352963.87,52,119197.12,29.1
+5,Friday,False,5863764.0,167251662.94,52,112764.69,28.52
+6,Saturday,True,6007455.0,160466078.26,52,115527.98,26.71
+7,Sunday,True,5074169.0,147733607.01,52,97580.17,29.11

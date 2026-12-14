@@ -1,0 +1,2 @@
+total_records,missing_pickup,missing_dropoff,missing_passenger_count,nonpositive_passengers,missing_distance,nonpositive_distance,distance_over_100_miles,negative_fares,negative_total_amount,zero_total_amount,missing_total_amount,invalid_trip_duration,duration_over_3_hours,pickup_outside_2024,missing_location
+41169720,0.0,0.0,4091232.0,401354.0,0.0,776305.0,1613.0,731024.0,609344.0,5062.0,0.0,13510.0,25349.0,56.0,0.0

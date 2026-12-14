@@ -1,0 +1,101 @@
+pickup_location_id,dropoff_location_id,trip_records,recorded_trip_charges,avg_trip_charge,avg_distance_miles,avg_duration_minutes,avg_speed_mph,pickup_zone,pickup_borough,dropoff_zone,dropoff_borough,pickup_airport,dropoff_airport
+237,236,275899,4341111.76,15.73,1.05,7.37,9.65,Upper East Side South,Manhattan,Upper East Side North,Manhattan,False,False
+236,237,237819,3842382.93,16.16,1.04,8.18,8.42,Upper East Side North,Manhattan,Upper East Side South,Manhattan,False,False
+237,237,184252,2580160.06,14.0,0.64,5.86,7.55,Upper East Side South,Manhattan,Upper East Side South,Manhattan,False,False
+236,236,180338,2386082.05,13.23,0.63,4.8,8.74,Upper East Side North,Manhattan,Upper East Side North,Manhattan,False,False
+161,237,129696,2266798.48,17.48,1.06,9.81,7.39,Midtown Center,Manhattan,Upper East Side South,Manhattan,False,False
+237,161,114927,2030111.27,17.66,1.04,10.55,6.91,Upper East Side South,Manhattan,Midtown Center,Manhattan,False,False
+161,236,108190,2409669.74,22.27,1.93,13.86,9.47,Midtown Center,Manhattan,Upper East Side North,Manhattan,False,False
+237,162,105536,1751461.68,16.6,0.98,9.05,7.62,Upper East Side South,Manhattan,Midtown East,Manhattan,False,False
+239,142,103640,1512316.68,14.59,0.88,6.19,9.32,Upper West Side South,Manhattan,Lincoln Square East,Manhattan,False,False
+142,239,103318,1548573.32,14.99,0.99,6.24,10.18,Lincoln Square East,Manhattan,Upper West Side South,Manhattan,False,False
+239,238,98006,1360088.28,13.88,0.84,5.19,10.54,Upper West Side South,Manhattan,Upper West Side North,Manhattan,False,False
+132,230,90974,8597548.26,94.51,17.98,60.45,19.55,JFK Airport,Queens,Times Sq/Theatre District,Manhattan,True,False
+236,161,90022,2019720.12,22.44,1.91,15.16,8.78,Upper East Side North,Manhattan,Midtown Center,Manhattan,False,False
+141,236,89979,1418184.77,15.76,1.09,7.8,9.26,Lenox Hill West,Manhattan,Upper East Side North,Manhattan,False,False
+186,230,83986,1773141.33,21.11,1.05,15.41,5.34,Penn Station/Madison Sq West,Manhattan,Times Sq/Theatre District,Manhattan,False,False
+162,237,83705,1428473.97,17.07,1.01,9.26,7.61,Midtown East,Manhattan,Upper East Side South,Manhattan,False,False
+238,239,83576,1145891.5,13.71,0.8,5.19,9.93,Upper West Side North,Manhattan,Upper West Side South,Manhattan,False,False
+236,141,83000,1380779.5,16.64,1.11,8.78,8.29,Upper East Side North,Manhattan,Lenox Hill West,Manhattan,False,False
+237,141,81203,1180508.65,14.54,0.76,6.62,7.67,Upper East Side South,Manhattan,Lenox Hill West,Manhattan,False,False
+138,230,81099,6460356.14,79.66,10.25,42.35,16.16,LaGuardia Airport,Queens,Times Sq/Theatre District,Manhattan,True,False
+132,265,80779,10463099.02,129.53,21.21,43.34,30.25,JFK Airport,Queens,Outside of NYC,N/A,True,False
+236,239,79593,1412629.49,17.75,1.44,9.07,10.25,Upper East Side North,Manhattan,Upper West Side South,Manhattan,False,False
+142,238,78724,1367418.85,17.37,1.5,8.19,11.78,Lincoln Square East,Manhattan,Upper West Side North,Manhattan,False,False
+263,236,76278,1016285.79,13.32,0.68,5.3,8.32,Yorkville West,Manhattan,Upper East Side North,Manhattan,False,False
+142,237,75867,1375523.88,18.13,1.33,10.06,8.69,Lincoln Square East,Manhattan,Upper East Side South,Manhattan,False,False
+161,234,75113,1476993.27,19.66,1.44,11.98,7.81,Midtown Center,Manhattan,Union Sq,Manhattan,False,False
+237,142,74941,1380279.06,18.42,1.28,10.43,8.09,Upper East Side South,Manhattan,Lincoln Square East,Manhattan,False,False
+236,162,74794,1573569.34,21.04,1.78,13.4,9.21,Upper East Side North,Manhattan,Midtown East,Manhattan,False,False
+161,164,74748,1281661.84,17.15,0.97,9.83,6.68,Midtown Center,Manhattan,Midtown South,Manhattan,False,False
+239,236,74623,1350150.77,18.09,1.48,9.54,9.95,Upper West Side South,Manhattan,Upper East Side North,Manhattan,False,False
+237,263,74373,1218559.54,16.38,1.2,7.97,9.98,Upper East Side South,Manhattan,Yorkville West,Manhattan,False,False
+186,161,74034,1576898.77,21.3,1.25,15.34,6.16,Penn Station/Madison Sq West,Manhattan,Midtown Center,Manhattan,False,False
+141,237,72914,1046436.44,14.35,0.72,6.69,7.25,Lenox Hill West,Manhattan,Upper East Side South,Manhattan,False,False
+236,238,72222,1271973.41,17.61,1.41,8.98,10.14,Upper East Side North,Manhattan,Upper West Side North,Manhattan,False,False
+142,236,71194,1527298.87,21.45,2.08,12.38,10.69,Lincoln Square East,Manhattan,Upper East Side North,Manhattan,False,False
+48,68,71062,1140161.81,16.04,1.14,7.74,10.14,Clinton East,Manhattan,East Chelsea,Manhattan,False,False
+161,161,70553,1124567.9,15.94,0.58,7.4,5.55,Midtown Center,Manhattan,Midtown Center,Manhattan,False,False
+263,141,70211,1002536.08,14.28,0.93,5.79,11.29,Yorkville West,Manhattan,Lenox Hill West,Manhattan,False,False
+162,236,70166,1506246.07,21.47,1.8,13.01,9.41,Midtown East,Manhattan,Upper East Side North,Manhattan,False,False
+140,236,69591,1219196.69,17.52,1.3,9.74,8.63,Lenox Hill East,Manhattan,Upper East Side North,Manhattan,False,False
+262,236,69291,1011027.95,14.59,0.88,6.84,8.22,Yorkville East,Manhattan,Upper East Side North,Manhattan,False,False
+163,236,68427,1404709.32,20.53,1.73,12.05,9.6,Midtown North,Manhattan,Upper East Side North,Manhattan,False,False
+236,142,68127,1429761.52,20.99,1.93,12.35,10.06,Upper East Side North,Manhattan,Lincoln Square East,Manhattan,False,False
+163,237,67320,1107558.52,16.45,0.96,8.67,7.51,Midtown North,Manhattan,Upper East Side South,Manhattan,False,False
+230,186,67237,1189524.66,17.69,1.0,10.73,6.59,Times Sq/Theatre District,Manhattan,Penn Station/Madison Sq West,Manhattan,False,False
+237,140,66584,1048135.52,15.74,0.91,8.46,7.14,Upper East Side South,Manhattan,Lenox Hill East,Manhattan,False,False
+107,170,66495,1035936.6,15.58,0.98,7.45,9.02,Gramercy,Manhattan,Murray Hill,Manhattan,False,False
+234,170,66196,1102404.94,16.65,1.0,8.67,7.75,Union Sq,Manhattan,Murray Hill,Manhattan,False,False
+239,239,66059,897397.65,13.58,0.63,4.7,8.62,Upper West Side South,Manhattan,Upper West Side South,Manhattan,False,False
+236,263,65109,894660.27,13.74,0.71,5.61,8.19,Upper East Side North,Manhattan,Yorkville West,Manhattan,False,False
+236,262,64169,969539.51,15.11,0.89,7.19,7.8,Upper East Side North,Manhattan,Yorkville East,Manhattan,False,False
+264,264,63733,1732021.13,27.18,3.19,15.7,11.12,N/A,Unknown,N/A,Unknown,False,False
+186,170,63377,1190991.12,18.79,1.02,12.25,5.75,Penn Station/Madison Sq West,Manhattan,Murray Hill,Manhattan,False,False
+238,142,62244,1066576.58,17.14,1.37,8.56,10.41,Upper West Side North,Manhattan,Lincoln Square East,Manhattan,False,False
+163,161,61266,994983.88,16.24,0.77,9.07,6.07,Midtown North,Manhattan,Midtown Center,Manhattan,False,False
+161,163,61221,1004477.3,16.41,0.79,9.26,5.91,Midtown Center,Manhattan,Midtown North,Manhattan,False,False
+236,140,61013,1104797.0,18.11,1.35,10.72,8.12,Upper East Side North,Manhattan,Lenox Hill East,Manhattan,False,False
+236,75,60916,851059.16,13.97,0.92,5.86,10.48,Upper East Side North,Manhattan,East Harlem South,Manhattan,False,False
+161,230,60740,1055065.42,17.37,0.73,10.65,4.84,Midtown Center,Manhattan,Times Sq/Theatre District,Manhattan,False,False
+238,236,60025,1038177.1,17.3,1.38,9.03,9.93,Upper West Side North,Manhattan,Upper East Side North,Manhattan,False,False
+162,141,59699,1046620.42,17.53,1.21,9.38,8.89,Midtown East,Manhattan,Lenox Hill West,Manhattan,False,False
+142,161,59397,1150634.49,19.37,1.41,12.3,7.66,Lincoln Square East,Manhattan,Midtown Center,Manhattan,False,False
+161,170,59178,1017108.35,17.19,0.97,9.76,6.56,Midtown Center,Manhattan,Murray Hill,Manhattan,False,False
+140,237,59075,936871.3,15.86,0.9,8.56,6.94,Lenox Hill East,Manhattan,Upper East Side South,Manhattan,False,False
+161,186,58897,1214256.57,20.62,1.27,13.98,6.13,Midtown Center,Manhattan,Penn Station/Madison Sq West,Manhattan,False,False
+141,263,58842,858881.91,14.6,1.01,5.97,11.57,Lenox Hill West,Manhattan,Yorkville West,Manhattan,False,False
+237,239,58764,1211274.26,20.61,1.78,12.09,9.59,Upper East Side South,Manhattan,Upper West Side South,Manhattan,False,False
+161,141,58600,1165782.87,19.89,1.47,12.01,8.05,Midtown Center,Manhattan,Lenox Hill West,Manhattan,False,False
+237,163,58376,981664.22,16.82,0.94,9.48,6.63,Upper East Side South,Manhattan,Midtown North,Manhattan,False,False
+142,48,57976,923162.01,15.92,1.01,7.91,8.77,Lincoln Square East,Manhattan,Clinton East,Manhattan,False,False
+164,161,57761,1008337.25,17.46,0.95,10.52,6.6,Midtown South,Manhattan,Midtown Center,Manhattan,False,False
+237,229,57710,987866.07,17.12,1.07,9.44,7.52,Upper East Side South,Manhattan,Sutton Place/Turtle Bay North,Manhattan,False,False
+186,234,57093,897287.26,15.72,0.95,8.17,8.09,Penn Station/Madison Sq West,Manhattan,Union Sq,Manhattan,False,False
+162,170,56497,906529.29,16.05,0.86,8.35,7.42,Midtown East,Manhattan,Murray Hill,Manhattan,False,False
+68,48,55461,1068018.48,19.26,1.22,12.01,7.42,East Chelsea,Manhattan,Clinton East,Manhattan,False,False
+142,142,55383,787332.76,14.22,0.66,5.27,7.92,Lincoln Square East,Manhattan,Lincoln Square East,Manhattan,False,False
+230,138,55328,4244370.81,76.71,11.32,35.76,20.68,Times Sq/Theatre District,Manhattan,LaGuardia Airport,Queens,False,True
+142,163,55038,820426.54,14.91,0.84,7.09,7.86,Lincoln Square East,Manhattan,Midtown North,Manhattan,False,False
+161,142,55029,1131069.37,20.55,1.46,12.87,7.47,Midtown Center,Manhattan,Lincoln Square East,Manhattan,False,False
+141,141,54827,761211.59,13.88,0.67,5.35,8.89,Lenox Hill West,Manhattan,Lenox Hill West,Manhattan,False,False
+239,143,54133,793140.4,14.65,0.89,6.41,8.8,Upper West Side South,Manhattan,Lincoln Square West,Manhattan,False,False
+237,262,52982,980077.19,18.5,1.46,10.42,8.98,Upper East Side South,Manhattan,Yorkville East,Manhattan,False,False
+170,234,52526,852263.0,16.23,1.05,8.18,8.54,Murray Hill,Manhattan,Union Sq,Manhattan,False,False
+230,142,52516,912680.28,17.38,1.15,9.28,8.29,Times Sq/Theatre District,Manhattan,Lincoln Square East,Manhattan,False,False
+263,237,52226,866668.48,16.59,1.19,8.74,8.98,Yorkville West,Manhattan,Upper East Side South,Manhattan,False,False
+230,161,51774,846139.0,16.34,0.78,9.18,5.78,Times Sq/Theatre District,Manhattan,Midtown Center,Manhattan,False,False
+142,230,51674,877914.04,16.99,1.05,9.55,7.54,Lincoln Square East,Manhattan,Times Sq/Theatre District,Manhattan,False,False
+68,68,51656,779553.19,15.09,0.79,6.0,9.39,East Chelsea,Manhattan,East Chelsea,Manhattan,False,False
+229,237,51449,875555.56,17.02,1.03,9.75,7.34,Sutton Place/Turtle Bay North,Manhattan,Upper East Side South,Manhattan,False,False
+239,237,50940,1032336.65,20.27,1.71,12.21,9.1,Upper West Side South,Manhattan,Upper East Side South,Manhattan,False,False
+48,48,50580,759367.95,15.01,0.66,5.94,8.06,Clinton East,Manhattan,Clinton East,Manhattan,False,False
+230,68,50533,979930.92,19.39,1.37,12.27,7.59,Times Sq/Theatre District,Manhattan,East Chelsea,Manhattan,False,False
+141,229,50488,790477.78,15.66,0.97,7.6,9.21,Lenox Hill West,Manhattan,Sutton Place/Turtle Bay North,Manhattan,False,False
+68,230,50239,1163819.98,23.17,1.45,17.26,6.0,East Chelsea,Manhattan,Times Sq/Theatre District,Manhattan,False,False
+132,132,50105,2077532.18,41.46,2.39,7.8,18.77,JFK Airport,Queens,JFK Airport,Queens,True,True
+43,161,50104,1037673.79,20.71,1.45,13.99,7.04,Central Park,Manhattan,Midtown Center,Manhattan,False,False
+249,79,50043,921155.92,18.41,1.25,11.06,7.22,West Village,Manhattan,East Village,Manhattan,False,False
+236,163,49901,1056293.17,21.17,1.72,13.72,8.35,Upper East Side North,Manhattan,Midtown North,Manhattan,False,False
+170,161,49638,878796.63,17.7,0.89,10.82,5.9,Murray Hill,Manhattan,Midtown Center,Manhattan,False,False
+246,48,49524,887018.98,17.91,1.12,10.25,8.04,West Chelsea/Hudson Yards,Manhattan,Clinton East,Manhattan,False,False

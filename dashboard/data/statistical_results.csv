@@ -1,0 +1,5 @@
+analysis,method,statistic,p_value,observations
+Weekday vs Weekend Daily Trips,Mann-Whitney U,14960.5,0.14332682362941607,366
+Daily Demand vs Average Trip Duration,Spearman Correlation,0.5548226327170408,6.212175137945841e-31,366
+Trip Distance vs Recorded Charge,Pearson Correlation,0.9221559702211776,,39674698
+Trip Distance vs Trip Duration,Pearson Correlation,0.7866881679681994,,39674698

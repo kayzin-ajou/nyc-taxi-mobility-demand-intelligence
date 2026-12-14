@@ -1,0 +1,65 @@
+pickup_borough,dropoff_borough,trip_records,recorded_trip_charges,avg_trip_charge
+Manhattan,Manhattan,33075929.0,710491749.3,21.48
+Queens,Manhattan,2119619.0,173631458.79,81.92
+Manhattan,Queens,1075281.0,74192020.3,69.0
+Queens,Queens,771248.0,32452656.99,42.08
+Manhattan,Brooklyn,741409.0,32900516.32,44.38
+Queens,Brooklyn,554257.0,38482886.53,69.43
+Brooklyn,Brooklyn,291132.0,6667012.84,22.9
+Brooklyn,Manhattan,180035.0,7100815.83,39.44
+Manhattan,Bronx,110698.0,5094694.16,46.02
+Queens,N/A,108102.0,14309001.5,132.37
+Manhattan,EWR,98356.0,12650058.11,128.62
+Manhattan,Unknown,88608.0,2109117.71,23.8
+Queens,Bronx,75248.0,5969476.92,79.33
+Brooklyn,Queens,66304.0,2832836.27,42.72
+Unknown,Unknown,63733.0,1732021.13,27.18
+Bronx,Manhattan,55164.0,2023983.83,36.69
+Manhattan,N/A,47550.0,5251173.51,110.43
+Unknown,Manhattan,42210.0,1236022.27,29.28
+Bronx,Bronx,36831.0,810621.75,22.01
+Brooklyn,Bronx,11451.0,712116.22,62.19
+Bronx,Brooklyn,10235.0,629136.98,61.47
+Bronx,Queens,10060.0,516261.79,51.32
+Queens,Unknown,5731.0,412569.64,71.99
+N/A,N/A,4598.0,376202.16,81.82
+Queens,Staten Island,4382.0,568606.89,129.76
+Unknown,Queens,3691.0,201078.02,54.48
+Queens,EWR,3683.0,741185.61,201.25
+Manhattan,Staten Island,3530.0,396916.2,112.44
+Unknown,Brooklyn,2411.0,133992.24,55.58
+Brooklyn,Unknown,2189.0,73769.05,33.7
+N/A,Queens,1194.0,69482.82,58.19
+N/A,Manhattan,1126.0,98311.85,87.31
+EWR,EWR,903.0,79761.01,88.33
+Brooklyn,N/A,873.0,108849.86,124.68
+N/A,EWR,835.0,88976.66,106.56
+Staten Island,Brooklyn,811.0,26705.17,32.93
+Brooklyn,Staten Island,780.0,27368.81,35.09
+Bronx,Unknown,751.0,31838.46,42.39
+Brooklyn,EWR,625.0,82209.57,131.54
+Bronx,N/A,491.0,48352.97,98.48
+N/A,Brooklyn,434.0,28433.54,65.52
+Unknown,Bronx,421.0,26420.15,62.76
+Unknown,N/A,365.0,43457.8,119.06
+Staten Island,Staten Island,295.0,7765.2,26.32
+Unknown,EWR,233.0,30021.59,128.85
+Staten Island,Manhattan,226.0,16878.24,74.68
+N/A,Bronx,179.0,10977.65,61.33
+EWR,N/A,132.0,10795.51,81.78
+EWR,Manhattan,80.0,10108.89,126.36
+Staten Island,Queens,66.0,5848.33,88.61
+N/A,Unknown,37.0,3674.18,99.3
+Staten Island,N/A,28.0,3982.96,142.25
+Bronx,EWR,23.0,3386.04,147.22
+N/A,Staten Island,22.0,2356.48,107.11
+EWR,Queens,21.0,4025.8,191.7
+Unknown,Staten Island,16.0,1892.0,118.25
+Staten Island,EWR,16.0,2140.68,133.79
+EWR,Unknown,11.0,1363.19,123.93
+Bronx,Staten Island,6.0,977.9,162.98
+EWR,Brooklyn,6.0,929.33,154.89
+EWR,Staten Island,5.0,560.1,112.02
+Staten Island,Bronx,5.0,506.58,101.32
+Staten Island,Unknown,4.0,441.08,110.27
+EWR,Bronx,3.0,441.04,147.01

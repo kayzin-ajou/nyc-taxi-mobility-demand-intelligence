@@ -1,0 +1,8 @@
+quality_status,trip_records,share_pct
+accepted,39674698,96.3686
+invalid_distance,766091,1.8608
+invalid_fare,675352,1.6404
+invalid_duration,38837,0.0943
+unrealistic_speed,11052,0.0268
+invalid_total_amount,3634,0.0088
+outside_2024,56,0.0001

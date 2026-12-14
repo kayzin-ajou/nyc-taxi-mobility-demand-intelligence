@@ -1,0 +1,9 @@
+rate_key,rate_name,trip_records,recorded_trip_charges,avg_trip_charge,avg_distance_miles,avg_duration_minutes,trip_share_pct
+1,Standard Rate,33837977,859564987.03,25.4,2.68,14.88,85.29
+-1,Unknown / Other,3694838,93563660.02,25.32,3.35,17.43,9.31
+2,JFK,1329942,124172197.53,93.37,17.88,51.69,3.35
+99,Unknown / Other,438017,15797823.14,36.07,8.21,49.18,1.1
+5,Negotiated Fare,162045,15485283.41,95.56,9.35,26.56,0.41
+3,Newark,116037,13862004.16,119.46,16.59,39.76,0.29
+4,Nassau / Westchester,95824,13133066.63,137.05,20.65,42.63,0.24
+6,Group Ride,18,178.38,9.91,1.46,8.73,0.0
